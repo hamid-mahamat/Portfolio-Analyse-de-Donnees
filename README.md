@@ -39,9 +39,8 @@ Titulaire d'une Licence en informatique (Bac+3) et actuellement Assistant IT, je
 - Python
   
 ### Objectif professionnel
+
 Mettre mes compétences en analyse de données, suivi des indicateurs et reporting au service des organisations et des entreprises.
 
-Merci de consulter mon portfolio !
-Mettre mes compétences en analyse de données, suivi des indicateurs et reporting au service des organisations et des entreprises.
 
 **Merci de consulter mon portfolio !**
