@@ -5,7 +5,7 @@ Bienvenue sur mon portfolio professionnel dédié à l'analyse et à la visualis
 
 ## À propos
 
-Titulaire d'une Licence en informatique (Bac+3) et actuellement Assistant IT, je développe mes compétences dans la collecte, le traitement, l'analyse et la visualisation des données afin de faciliter le suivi des indicateurs et la prise de décision.
+Titulaire d'une Licence en informatique et actuellement Assistant IT, je développe mes compétences dans la collecte, le traitement, l'analyse et la visualisation des données afin de faciliter le suivi des indicateurs et la prise de décision.
 
 ## Projets réalisés
 
